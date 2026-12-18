@@ -10,11 +10,6 @@ Built with **Python + AI**. Designed for digital agencies, web developers, and f
 
 ---
 
-## 📺 Full Tutorial
-
-Watch the complete build on YouTube:
-**[I Built an AI Agent for Freelancers That Finds Clients & Does Outreach Automatically](https://youtube.com/@Ai-with-Rajpalsinh)**
-
 ---
 
 ## 🚀 What It Does
@@ -112,7 +107,7 @@ leadhunter-ai/
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/Rdzala30/ai-agent-freelancer.git
+git clone https://github.com/Niya3-Navya/ai-agent-freelancer.git
 cd ai-agent-freelancer
 ```
 
@@ -158,7 +153,7 @@ WHATSAPP_PHONE_NUMBER_ID=
 DRY_RUN=true
 ```
 
-> ⚠️ **NEVER share your `.env` file or commit it to GitHub. Your API keys are strictly secret.**
+> 
 
 ### Step 4 — Add Google Service Account (Optional for Google Sheets)
 
@@ -245,16 +240,3 @@ Follow-ups are automatically skipped if the lead replied, opted out, or converte
 MIT License — free to use, modify, and distribute. See [LICENSE](LICENSE) for details.
 
 ---
-
-## 🙋 About the Creator
-
-Built by **Rajpalsinh Zala** — AI Automation Engineer & YouTuber
-
-- 📺 YouTube: [@Ai-with-Rajpalsinh](https://youtube.com/@Ai-with-Rajpalsinh)
-- 📸 Instagram: [@rajpalsinh__zala](https://instagram.com/rajpalsinh__zala)
-- 💼 LinkedIn: [rajpalsinh-zala](https://linkedin.com/in/rajpalsinh-zala-a92b82276/)
-- 📧 Email: rajpalsinh.zala.ai@gmail.com
-
----
-
-> ⭐ If this project helped you, please star the repo and subscribe to the channel!
